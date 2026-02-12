@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Kaganat | Компьютерный клуб</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="send.php">
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>KAGANAT</h1>
+        <p>Этно атмосфера. Максимальный комфорт. Побеждай.</p>
+    </div>
+</header>
+
+<section class="about-section">
+    <h2>О нас</h2>
+    <p class="about-text">
+        Компьютерный клуб Kaganat — это сочетание современной игровой техники 
+        и этнической атмосферы силы и духа каганата.
+        Комфортные зоны, мощные ПК и идеальные условия для игры.
+    </p>
+</section>
+
+<section class="price-section">
+    <h2>Цены</h2>
+
+    <div class="price-container" >
+        
+
+        <div class="card">
+            <h3>Комфорт</h3>
+           
+            <ul>
+                <li>1 час — 250 сом</li>
+                <li>3 часа — 600 сом</li>
+                <li>5 часов — 900 сом</li>
+                <li>Ночь — 1000 сом</li>
+            </ul>
+            <button class="booking-btn" name="comfort_buttons"><a href="comfort.html">Подробнее</a></button>
+        </div>
+
+        <div class="card">
+            <h3>VIP</h3>
+            <ul>
+                <li>1 час — 350 сом</li>
+                <li>3 часа — 800 сом</li>
+                <li>5 часов — 1000 сом</li>
+                <li>Ночь — 1200 сом</li>
+            </ul>
+            <button class="booking-btn" name="vip_buttons"><a href="vip.html">Подробнее</a></button>
+        </div>
+
+        <div class="card">
+            <h3>Премиум</h3>
+            <ul>
+                <li>1 час — 400 сом</li>
+                <li>3 часа — 900 сом</li>
+                <li>5 часов — 1200 сом</li>
+                <li>Ночь — 1500 сом</li>
+            </ul>
+            <button class="booking-btn" name="premium_buttons"><a href="premium.html">Подробнее</a></button>
+        </div>
+
+        <div class="card">
+            <h3>Дуо</h3>
+            <ul>
+                <li>1 час — 350 сом</li>
+                <li>3 часа — 800 сом</li>
+                <li>5 часов — 1000 сом</li>
+                <li>Ночь — 1000 сом</li>
+            </ul>
+            <button class="booking-btn" name="duo_buttons"><a href="duo.html">Подробнее</a></button>
+        </div>
+
+    </div>
+
+   <div class="booking-card">
+    <h4>Забронировать</h4>
+    <p>Для бронирования зала, пожалуйста, свяжитесь с нами по телефону:<br>
+    <strong>+996 224 262 222</strong></p>
+<form action="send.php" method="POST">
+    <input type="text" name="name" placeholder="Имя">
+    <input type="text" name="phone" placeholder="+996">
+    <input type="time" name="time">
+    <input type="number" name="pcs" placeholder="Количество компьютеров">
+    <button class="booking-btn">Забронировать</button>
+</form>
+</div>
+</section>
+
+<footer>
+    © 2026 Kaganat Computer Club | Почувствуй силу игры
+</footer>
+
+</body>
+</html>

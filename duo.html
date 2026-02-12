@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Gaming Hall</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Marcellus', serif;
+    background-color: #1a120b;
+    color: #f5e6c8;
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                url('image/main_image.png') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header-content h1 {
+    font-size: 4rem;
+    letter-spacing: 6px;
+    color: #d4af37;
+}
+
+.header-content p {
+    font-size: 1.4rem;
+    margin-top: 15px;
+}
+
+/* ================= SECTIONS ================= */
+
+section {
+    padding: 80px 10%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #d4af37;
+}
+
+/* ================= CARDS ================= */
+
+.card-style {
+    background-color: #2a1f16;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 700px;
+    margin: auto;
+    box-shadow: 0 0 25px rgba(212,175,55,0.15);
+    text-align: center;
+}
+
+/* ================= BOOKING ================= */
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.booking-form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(212,175,55,0.4);
+    background-color: #1a120b;
+    color: #f5e6c8;
+    font-size: 1rem;
+}
+
+.booking-form input:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 10px rgba(212,175,55,0.4);
+}
+
+.booking-btn {
+    padding: 14px;
+    font-size: 1.1rem;
+    background: linear-gradient(180deg, #d4af37 0%, #b88c2a 100%);
+    color: #1a120b;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+.booking-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(212,175,55,0.4);
+}
+
+/* ================= COMFORT ================= */
+
+.comfort-list {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.comfort-list li {
+    padding: 12px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.comfort-list li:hover {
+    color: #d4af37;
+    transform: translateX(5px);
+}
+
+.comfort-list li:last-child {
+    border-bottom: none;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #0f0a06;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>DUO HALL</h1>
+        <p>Игровой зал премиум уровня</p>
+    </div>
+</header>
+
+<section>
+    <h2>Бронирование</h2>
+    <div class="card-style">
+        <p>Свяжитесь с нами: <strong>+996 555 123 456</strong></p>
+
+        <form class="booking-form">
+            <input type="text" placeholder="Имя">
+            <input type="text" placeholder="Телефон">
+            <input type="text" placeholder="Дата и время">
+            <input type="number" placeholder="Количество компьютеров">
+            <button class="booking-btn">Забронировать</button>
+        </form>
+    </div>
+</section>
+
+<section>
+    <h2>Комфортный зал</h2>
+    <div class="card-style">
+        <ul class="comfort-list">
+            <li>Монитор - 2560x1440, 27 дюйма 300гц</li>
+            <li>Клавиатура - Epomaker RGB, Магнитные</li>
+            <li>Мышь - Zowie s2-c </li>
+            <li>Наушники - Hyperx Cloud 3 </li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    © 2026 Premium Gaming Hall
+</footer>
+
+</body>
+</html>
